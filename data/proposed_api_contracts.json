@@ -1,0 +1,317 @@
+[
+  {
+    "method": "POST",
+    "path": "/v1/projects",
+    "owner": "CMP02",
+    "input_schema": "ProjectCreate",
+    "output_schema": "ProjectRef",
+    "contract": "authorized owner; conflict duplicate key",
+    "status": "Proposed"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/projects/{p}/revisions",
+    "owner": "CMP02",
+    "input_schema": "RevisionFork",
+    "output_schema": "RevisionRef",
+    "contract": "if-match base digest; 409 stale",
+    "status": "Proposed"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/revisions/{r}/commands",
+    "owner": "CMP07,CMP08",
+    "input_schema": "DesignCommand",
+    "output_schema": "CommandResult",
+    "contract": "if-match; atomic geometry/net update or rollback",
+    "status": "Proposed"
+  },
+  {
+    "method": "GET",
+    "path": "/v1/revisions/{r}/objects/{id}",
+    "owner": "CMP07",
+    "input_schema": "query view type",
+    "output_schema": "ObjectView",
+    "contract": "ACL; stable object IDs",
+    "status": "Proposed"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/revisions/{r}/imports",
+    "owner": "CMP20",
+    "input_schema": "ImportRequest",
+    "output_schema": "ImportReport",
+    "contract": "stage before commit; explicit losses/unsupported",
+    "status": "Proposed"
+  },
+  {
+    "method": "GET",
+    "path": "/v1/technologies/{t}/capabilities",
+    "owner": "CMP05",
+    "input_schema": "version and scope",
+    "output_schema": "CapabilityManifest",
+    "contract": "entitlement; supported constraints",
+    "status": "Proposed"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/technologies",
+    "owner": "CMP05",
+    "input_schema": "TechnologyImport",
+    "output_schema": "ValidationReport",
+    "contract": "license review; source digest",
+    "status": "Proposed"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/geometry/{r}/features",
+    "owner": "CMP08",
+    "input_schema": "FeatureCommand",
+    "output_schema": "GeometryDelta",
+    "contract": "atomic; topology mapping and failure",
+    "status": "Proposed"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/geometry/{r}/checks",
+    "owner": "CMP08",
+    "input_schema": "GeometryCheck",
+    "output_schema": "ViolationSet",
+    "contract": "typed tolerance and frame",
+    "status": "Proposed"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/meshes",
+    "owner": "CMP09",
+    "input_schema": "MeshRequest",
+    "output_schema": "MeshJobRef",
+    "contract": "geometry digest and region/material tags required",
+    "status": "Proposed"
+  },
+  {
+    "method": "GET",
+    "path": "/v1/meshes/{m}/quality",
+    "owner": "CMP09",
+    "input_schema": "query",
+    "output_schema": "MeshQuality",
+    "contract": "no hidden invalid elements",
+    "status": "Proposed"
+  },
+  {
+    "method": "GET",
+    "path": "/v1/model-families",
+    "owner": "CMP04",
+    "input_schema": "domain/filter",
+    "output_schema": "FamilyPage",
+    "contract": "pagination; state and applicability",
+    "status": "Proposed"
+  },
+  {
+    "method": "GET",
+    "path": "/v1/model-configurations/{id}",
+    "owner": "CMP04",
+    "input_schema": "query",
+    "output_schema": "ConfigurationRevision",
+    "contract": "scope, provenance, all lifecycle fields",
+    "status": "Proposed"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/model-configurations/{id}/specifications",
+    "owner": "CMP04",
+    "input_schema": "SpecificationDraft",
+    "output_schema": "ConfigurationRevision",
+    "contract": "cannot overwrite original; gates",
+    "status": "Proposed"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/model-configurations/{id}/promotions",
+    "owner": "CMP18",
+    "input_schema": "PromotionRequest",
+    "output_schema": "GateDecision",
+    "contract": "review evidence and rights",
+    "status": "Proposed"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/solver/validate",
+    "owner": "CMP11",
+    "input_schema": "ProblemManifest",
+    "output_schema": "ValidationReport",
+    "contract": "validate units/material/mesh/route before queue",
+    "status": "Proposed"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/runs",
+    "owner": "CMP10",
+    "input_schema": "RunManifest",
+    "output_schema": "RunRef",
+    "contract": "idempotency-key; freeze dependencies",
+    "status": "Proposed"
+  },
+  {
+    "method": "GET",
+    "path": "/v1/runs/{id}",
+    "owner": "CMP10",
+    "input_schema": "query",
+    "output_schema": "RunStatus",
+    "contract": "owned scope, state and progress",
+    "status": "Proposed"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/runs/{id}/cancel",
+    "owner": "CMP22",
+    "input_schema": "CancelRequest",
+    "output_schema": "RunStatus",
+    "contract": "request acknowledged; no false final result",
+    "status": "Proposed"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/runs/{id}/resume",
+    "owner": "CMP22",
+    "input_schema": "ResumeRequest",
+    "output_schema": "AttemptRef",
+    "contract": "compatible checkpoint only",
+    "status": "Proposed"
+  },
+  {
+    "method": "GET",
+    "path": "/v1/runs/{id}/events",
+    "owner": "CMP21",
+    "input_schema": "cursor",
+    "output_schema": "EventStream",
+    "contract": "resume cursor; auth scope",
+    "status": "Proposed"
+  },
+  {
+    "method": "GET",
+    "path": "/v1/runs/{id}/results",
+    "owner": "CMP12",
+    "input_schema": "filter/page",
+    "output_schema": "ResultIndex",
+    "contract": "status, units, raw digest and evidence",
+    "status": "Proposed"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/results/{id}/query",
+    "owner": "CMP12",
+    "input_schema": "FieldQuery",
+    "output_schema": "TypedResult",
+    "contract": "mesh revision/frame, downsampling flagged",
+    "status": "Proposed"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/validation/jobs",
+    "owner": "CMP13",
+    "input_schema": "ReferenceContract",
+    "output_schema": "TestRunRef",
+    "contract": "independent engine/version and tolerance source",
+    "status": "Proposed"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/upgrades",
+    "owner": "CMP14",
+    "input_schema": "UpgradeRequest",
+    "output_schema": "CandidatePlan",
+    "contract": "immutable baseline and explicit budget",
+    "status": "Proposed"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/optimizations",
+    "owner": "CMP14",
+    "input_schema": "ObjectiveConstraintSet",
+    "output_schema": "SearchRef",
+    "contract": "hard gates enforced after solve",
+    "status": "Proposed"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/ml/training",
+    "owner": "CMP15",
+    "input_schema": "TrainingManifest",
+    "output_schema": "ModelTrainRef",
+    "contract": "dataset ACL/split and license checks",
+    "status": "Proposed"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/ml/predict",
+    "owner": "CMP15",
+    "input_schema": "InferenceRequest",
+    "output_schema": "Prediction",
+    "contract": "model card, uncertainty and OOD flags",
+    "status": "Proposed"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/assistant/drafts",
+    "owner": "CMP16",
+    "input_schema": "GroundedDraftRequest",
+    "output_schema": "DraftArtifact",
+    "contract": "citations, ACL, validation pending",
+    "status": "Proposed"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/agents/plans",
+    "owner": "CMP17",
+    "input_schema": "AgentTaskRequest",
+    "output_schema": "AgentPlan",
+    "contract": "typed permitted tools, budget and scope",
+    "status": "Proposed"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/approvals",
+    "owner": "CMP18",
+    "input_schema": "ApprovalRequest",
+    "output_schema": "ApprovalRef",
+    "contract": "actor/action/revision expiry binding",
+    "status": "Proposed"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/approvals/{id}/decision",
+    "owner": "CMP18",
+    "input_schema": "Decision",
+    "output_schema": "GateDecision",
+    "contract": "reviewer distinct as policy; replay denied",
+    "status": "Proposed"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/waivers",
+    "owner": "CMP18",
+    "input_schema": "WaiverRequest",
+    "output_schema": "WaiverRef",
+    "contract": "underlying violation immutable, expiry",
+    "status": "Proposed"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/releases",
+    "owner": "CMP19",
+    "input_schema": "ReleaseScope",
+    "output_schema": "ReleaseDraft",
+    "contract": "failed gates block qualification",
+    "status": "Proposed"
+  },
+  {
+    "method": "POST",
+    "path": "/v1/releases/{id}/exports",
+    "owner": "CMP23",
+    "input_schema": "ExportRequest",
+    "output_schema": "ArtifactRef",
+    "contract": "scope, content digest, result uncertainty",
+    "status": "Proposed"
+  }
+]

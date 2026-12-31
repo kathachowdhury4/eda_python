@@ -1,0 +1,415 @@
+[
+  {
+    "id": "UC01",
+    "actor": "RTL engineer",
+    "workflow": "Create and elaborate a parameterized logic block",
+    "scope": "D05,D06",
+    "acceptance": "Supported language, explicit interface, lint passes; generated RTL simulation test.",
+    "design_owners": [
+      "ENG-D05",
+      "ENG-D06"
+    ],
+    "scenario_test_id": "ST-UC01",
+    "status": "Planned; not executed"
+  },
+  {
+    "id": "UC02",
+    "actor": "SoC architect",
+    "workflow": "Compose processor, memory and IP interconnect",
+    "scope": "D05,D06",
+    "acceptance": "Address overlaps/clock crossings flagged; transaction latency report.",
+    "design_owners": [
+      "ENG-D05",
+      "ENG-D06"
+    ],
+    "scenario_test_id": "ST-UC02",
+    "status": "Planned; not executed"
+  },
+  {
+    "id": "UC03",
+    "actor": "Verification engineer",
+    "workflow": "Simulate seeded functional regression",
+    "scope": "D05,D16",
+    "acceptance": "Assertions, waveforms, coverage and reproducible replay.",
+    "design_owners": [
+      "ENG-D05",
+      "ENG-D16"
+    ],
+    "scenario_test_id": "ST-UC03",
+    "status": "Planned; not executed"
+  },
+  {
+    "id": "UC04",
+    "actor": "Verification engineer",
+    "workflow": "Formally prove properties and equivalence",
+    "scope": "D07,D16",
+    "acceptance": "Bounded/proven/inconclusive distinct; counterexample on failure.",
+    "design_owners": [
+      "ENG-D07",
+      "ENG-D16"
+    ],
+    "scenario_test_id": "ST-UC04",
+    "status": "Planned; not executed"
+  },
+  {
+    "id": "UC05",
+    "actor": "Implementation engineer",
+    "workflow": "Synthesize RTL to gate-level netlist",
+    "scope": "D07,D11",
+    "acceptance": "Mapped cell validity and equivalence passed.",
+    "design_owners": [
+      "ENG-D07",
+      "ENG-D11"
+    ],
+    "scenario_test_id": "ST-UC05",
+    "status": "Planned; not executed"
+  },
+  {
+    "id": "UC06",
+    "actor": "Physical design engineer",
+    "workflow": "Floorplan macros and I/O",
+    "scope": "D09,D18",
+    "acceptance": "Bounds, keepout, density and stable net IDs verified.",
+    "design_owners": [
+      "ENG-D09",
+      "ENG-D18"
+    ],
+    "scenario_test_id": "ST-UC06",
+    "status": "Planned; not executed"
+  },
+  {
+    "id": "UC07",
+    "actor": "Physical design engineer",
+    "workflow": "Place cells and close timing",
+    "scope": "D07,D09,D11",
+    "acceptance": "Placement legal; requirement slack results across corners.",
+    "design_owners": [
+      "ENG-D07",
+      "ENG-D09",
+      "ENG-D11"
+    ],
+    "scenario_test_id": "ST-UC07",
+    "status": "Planned; not executed"
+  },
+  {
+    "id": "UC08",
+    "actor": "Physical design engineer",
+    "workflow": "Build clock trees and route nets",
+    "scope": "D10,D11",
+    "acceptance": "Skew, connectivity and routing rule evidence.",
+    "design_owners": [
+      "ENG-D10",
+      "ENG-D11"
+    ],
+    "scenario_test_id": "ST-UC08",
+    "status": "Planned; not executed"
+  },
+  {
+    "id": "UC09",
+    "actor": "Sign-off engineer",
+    "workflow": "Run multi-corner timing and IR analysis",
+    "scope": "D11,D12,D13",
+    "acceptance": "All declared scenarios complete, violations and waivers visible.",
+    "design_owners": [
+      "ENG-D11",
+      "ENG-D12",
+      "ENG-D13"
+    ],
+    "scenario_test_id": "ST-UC09",
+    "status": "Planned; not executed"
+  },
+  {
+    "id": "UC10",
+    "actor": "Sign-off engineer",
+    "workflow": "DRC/LVS and extraction",
+    "scope": "D13,D16,D18",
+    "acceptance": "Known bad/known good geometry, extracted connectivity and parasitics.",
+    "design_owners": [
+      "ENG-D13",
+      "ENG-D16",
+      "ENG-D18"
+    ],
+    "scenario_test_id": "ST-UC10",
+    "status": "Planned; not executed"
+  },
+  {
+    "id": "UC11",
+    "actor": "DFT engineer",
+    "workflow": "Insert and validate scan and memory test",
+    "scope": "D16,D17",
+    "acceptance": "Fault classes, detection, pattern validation, functional equivalence.",
+    "design_owners": [
+      "ENG-D16",
+      "ENG-D17"
+    ],
+    "scenario_test_id": "ST-UC11",
+    "status": "Planned; not executed"
+  },
+  {
+    "id": "UC12",
+    "actor": "Analog engineer",
+    "workflow": "Create amplifier schematic and characterize",
+    "scope": "D03,D04",
+    "acceptance": "DC, transient, AC and noise evidence; pre/post layout comparison.",
+    "design_owners": [
+      "ENG-D03",
+      "ENG-D04"
+    ],
+    "scenario_test_id": "ST-UC12",
+    "status": "Planned; not executed"
+  },
+  {
+    "id": "UC13",
+    "actor": "Device engineer",
+    "workflow": "Model semiconductor diode/FinFET cross-section",
+    "scope": "D01,D03,D18",
+    "acceptance": "Mesh, convergence, IV/CV and valid parameter envelope.",
+    "design_owners": [
+      "ENG-D01",
+      "ENG-D03",
+      "ENG-D18"
+    ],
+    "scenario_test_id": "ST-UC13",
+    "status": "Planned; not executed"
+  },
+  {
+    "id": "UC14",
+    "actor": "Process engineer",
+    "workflow": "Simulate masked process structure",
+    "scope": "D01,D02,D18",
+    "acceptance": "Process stages, material and dopant profiles traceable.",
+    "design_owners": [
+      "ENG-D01",
+      "ENG-D02",
+      "ENG-D18"
+    ],
+    "scenario_test_id": "ST-UC14",
+    "status": "Planned; not executed"
+  },
+  {
+    "id": "UC15",
+    "actor": "RF engineer",
+    "workflow": "Build ported 3D transmission line or filter",
+    "scope": "D13,D14,D18",
+    "acceptance": "S-parameter comparison, calibrated materials and port definitions.",
+    "design_owners": [
+      "ENG-D13",
+      "ENG-D14",
+      "ENG-D18"
+    ],
+    "scenario_test_id": "ST-UC15",
+    "status": "Planned; not executed"
+  },
+  {
+    "id": "UC16",
+    "actor": "SI/PI engineer",
+    "workflow": "Evaluate high-speed PCB link and PDN",
+    "scope": "D12,D13,D14,D18",
+    "acceptance": "Eye/link and impedance/IR evidence with supported models.",
+    "design_owners": [
+      "ENG-D12",
+      "ENG-D13",
+      "ENG-D14",
+      "ENG-D18"
+    ],
+    "scenario_test_id": "ST-UC16",
+    "status": "Planned; not executed"
+  },
+  {
+    "id": "UC17",
+    "actor": "PCB engineer",
+    "workflow": "Create multilayer or rigid-flex PCB",
+    "scope": "D13,D16,D18",
+    "acceptance": "Schematic/PCB connectivity, route/clearance/manufacturing export.",
+    "design_owners": [
+      "ENG-D13",
+      "ENG-D16",
+      "ENG-D18"
+    ],
+    "scenario_test_id": "ST-UC17",
+    "status": "Planned; not executed"
+  },
+  {
+    "id": "UC18",
+    "actor": "Package engineer",
+    "workflow": "Assemble 2.5D interposer and chiplets",
+    "scope": "D13,D15,D18",
+    "acceptance": "Bump map, die orientation, collision/stack constraints and inter-die connectivity.",
+    "design_owners": [
+      "ENG-D13",
+      "ENG-D15",
+      "ENG-D18"
+    ],
+    "scenario_test_id": "ST-UC18",
+    "status": "Planned; not executed"
+  },
+  {
+    "id": "UC19",
+    "actor": "Package engineer",
+    "workflow": "Analyze 3D die stack electrothermal/warpage",
+    "scope": "D12,D15,D17,D18",
+    "acceptance": "Heat conservation, field mapping, displacement and reliability bounds.",
+    "design_owners": [
+      "ENG-D12",
+      "ENG-D15",
+      "ENG-D17",
+      "ENG-D18"
+    ],
+    "scenario_test_id": "ST-UC19",
+    "status": "Planned; not executed"
+  },
+  {
+    "id": "UC20",
+    "actor": "FPGA engineer",
+    "workflow": "Build reference application on open/licensed FPGA",
+    "scope": "D08,D11,D16",
+    "acceptance": "Resource mapping/fit/timing and hardware validation if available.",
+    "design_owners": [
+      "ENG-D08",
+      "ENG-D11",
+      "ENG-D16"
+    ],
+    "scenario_test_id": "ST-UC20",
+    "status": "Planned; not executed"
+  },
+  {
+    "id": "UC21",
+    "actor": "Reliability engineer",
+    "workflow": "Estimate aging and process variation",
+    "scope": "D01,D02,D17",
+    "acceptance": "Holdout data, uncertainty, failure evidence and valid range.",
+    "design_owners": [
+      "ENG-D01",
+      "ENG-D02",
+      "ENG-D17"
+    ],
+    "scenario_test_id": "ST-UC21",
+    "status": "Planned; not executed"
+  },
+  {
+    "id": "UC22",
+    "actor": "Data scientist",
+    "workflow": "Train PPA or congestion predictor",
+    "scope": "D19",
+    "acceptance": "Grouped split, holdout accuracy and out-of-domain check.",
+    "design_owners": [
+      "ENG-D19"
+    ],
+    "scenario_test_id": "ST-UC22",
+    "status": "Planned; not executed"
+  },
+  {
+    "id": "UC23",
+    "actor": "Design optimization engineer",
+    "workflow": "Upgrade candidate mathematical model",
+    "scope": "D19,W05",
+    "acceptance": "Benchmark vs original, invalid candidate rejected, original retained.",
+    "design_owners": [
+      "ENG-D19",
+      "CMP04",
+      "CMP18",
+      "CMP13",
+      "CMP14",
+      "CMP02"
+    ],
+    "scenario_test_id": "ST-UC23",
+    "status": "Planned; not executed"
+  },
+  {
+    "id": "UC24",
+    "actor": "Verification lead",
+    "workflow": "Use agent to draft test plan or RTL",
+    "scope": "D16,D20",
+    "acceptance": "Cited draft, human approval, deterministic test evidence.",
+    "design_owners": [
+      "ENG-D16",
+      "ENG-D20"
+    ],
+    "scenario_test_id": "ST-UC24",
+    "status": "Planned; not executed"
+  },
+  {
+    "id": "UC25",
+    "actor": "Release approver",
+    "workflow": "Generate sign-off qualification report",
+    "scope": "D11,D16,D17,W05",
+    "acceptance": "PDK rights and validation status; incomplete scopes cannot be released as qualified.",
+    "design_owners": [
+      "ENG-D11",
+      "ENG-D16",
+      "ENG-D17",
+      "CMP04",
+      "CMP18",
+      "CMP13",
+      "CMP14",
+      "CMP02"
+    ],
+    "scenario_test_id": "ST-UC25",
+    "status": "Planned; not executed"
+  },
+  {
+    "id": "UC26",
+    "actor": "Platform administrator",
+    "workflow": "Import versioned PDK and model library",
+    "scope": "D03,W04,W07",
+    "acceptance": "Entitlement, schema, version, compatibility and audit recorded.",
+    "design_owners": [
+      "ENG-D03",
+      "CMP05",
+      "CMP20",
+      "CMP03",
+      "CMP22",
+      "CMP21",
+      "CMP01",
+      "CMP19"
+    ],
+    "scenario_test_id": "ST-UC26",
+    "status": "Planned; not executed"
+  },
+  {
+    "id": "UC27",
+    "actor": "Platform user",
+    "workflow": "Compare baseline and optimized multiple simulations",
+    "scope": "D19,W03,W05",
+    "acceptance": "Identical constraints, inputs, uncertainty and benchmark conditions.",
+    "design_owners": [
+      "ENG-D19",
+      "CMP10",
+      "CMP11",
+      "CMP14",
+      "CMP24",
+      "CMP22",
+      "CMP12",
+      "CMP13",
+      "CMP04",
+      "CMP18",
+      "CMP02"
+    ],
+    "scenario_test_id": "ST-UC27",
+    "status": "Planned; not executed"
+  },
+  {
+    "id": "UC28",
+    "actor": "Platform user",
+    "workflow": "Print/export design report and evidence",
+    "scope": "W01,W03,W07",
+    "acceptance": "Export source revisions, metrics, failure status and page-readable plots.",
+    "design_owners": [
+      "CMP02",
+      "CMP01",
+      "CMP07",
+      "CMP12",
+      "CMP10",
+      "CMP11",
+      "CMP14",
+      "CMP24",
+      "CMP22",
+      "CMP13",
+      "CMP03",
+      "CMP21",
+      "CMP19"
+    ],
+    "scenario_test_id": "ST-UC28",
+    "status": "Planned; not executed"
+  }
+]

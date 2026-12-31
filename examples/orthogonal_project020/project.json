@@ -1,0 +1,36 @@
+{
+  "name": "L-section conductor",
+  "voltage_v": {
+    "z_min": 0.0,
+    "z_max": 0.1
+  },
+  "temperature_k": {
+    "z_min": 300.0,
+    "z_max": 300.0
+  },
+  "convection": {},
+  "heat_flux_w_m2": {},
+  "clamp_faces": [
+    "z_min"
+  ],
+  "traction_pa": {
+    "z_max": [
+      0.0,
+      0.0,
+      1000000.0
+    ]
+  },
+  "reference_temperature_k": 300.0,
+  "analytic_reference": false,
+  "materials": [
+    {
+      "name": "solid",
+      "sigma_s_m": 20000.0,
+      "k_w_mk": 20.0,
+      "young_pa": 100000000000.0,
+      "poisson": 0.0,
+      "alpha_per_k": 0.0,
+      "heat_w_m3": 0.0
+    }
+  ]
+}

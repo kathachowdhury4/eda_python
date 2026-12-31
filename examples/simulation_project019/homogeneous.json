@@ -1,0 +1,38 @@
+{
+  "name": "Homogeneous package verification",
+  "width_m": 0.004,
+  "depth_m": 0.004,
+  "mesh": [
+    4,
+    4,
+    8
+  ],
+  "layers": [
+    {
+      "name": "Conductive solid",
+      "thickness_m": 0.002,
+      "sigma_s_m": 20000.0,
+      "k_w_mk": 20.0,
+      "young_pa": 100000000000.0,
+      "poisson": 0.25,
+      "alpha_per_k": 2e-06,
+      "heat_w_m3": 0.0
+    }
+  ],
+  "voltage_v": {
+    "x_min": 0.0,
+    "x_max": 0.1
+  },
+  "temperature_k": {
+    "z_min": 300.0,
+    "z_max": 300.0
+  },
+  "convection": {},
+  "heat_flux_w_m2": {},
+  "clamp_faces": [
+    "z_min"
+  ],
+  "traction_pa": {},
+  "reference_temperature_k": 300.0,
+  "analytic_reference": true
+}

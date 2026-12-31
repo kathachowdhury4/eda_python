@@ -1,0 +1,7 @@
+{
+  "load_steps": 5,
+  "max_iterations": 20,
+  "relative_force_tolerance": 1e-08,
+  "prescribed_displacement_m": {},
+  "analytic_uniaxial_reference": true
+}

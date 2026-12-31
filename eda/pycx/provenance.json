@@ -1,0 +1,21 @@
+{
+  "source": "User-provided NeuroSilicon-PyCX v2.5; repair 065 (2.5.1)",
+  "adaptation": "relative imports only",
+  "upstream_source_sha256": {
+    "unified.py": "2855e7a976bf022ff468a92fa323c200facb4ce9450e5406e9ca4debe41989b7",
+    "arithmetic_reference.py": "5a862f5cc723e20f9ffbd6a2f6270028cb2d32e9ff558625c15e6f384ae1946f",
+    "sequential.py": "6b5a55a1fb4e44dce5eaf603a1d3c6b531a1de5ece4e15fd5590d383125c92f4",
+    "multireg.py": "d4c738ab7eb82ae82f4c0615eb08a298080d076e11368659042594939326b71a",
+    "ir_bridge.py": "d1eaa8648dbe5f0e7f8a6311203f3e97e29630218d416843eeaeb83710f6222b",
+    "sv_names.py": "cb7a196684772c2503fc2d3d4d7cc721ec21fbc4fb29f0a62b23b9fe724ad4fd",
+    "cpp_to_rtl.py": "752529f883e6c5678d20f908256fb64db0bac2c45f1c6621a1e9552226cf2dc7",
+    "mlir_export.py": "4b0a469307e8ee02fb0313d3a4fd957d39e90821ea05af88c14717445d5b8458",
+    "fsm_reachability.py": "6602518e34803feb11ad3602ae0d1c1000f9a5b3a77c588efdbd06c10f954c94",
+    "fsm_minimize.py": "5d03a30abf0a17125292e6c7b226ab58e8682dcb33cc130b3a5b9e2013471af9",
+    "fsm_analysis.py": "655a8894b364fce63d69793a52c4100501f93a85d4f12527efd22c8c50b43884",
+    "candidate_validation.py": "dda1889323156bfc664ed4063164e5e74a7c068f9a79a9e96d1ee80af1ab94e7",
+    "ml_search.py": "11c81344e82d266da70bae13db7203024b8f7d0e313f980ed1362c05a1258d04",
+    "ppa_train.py": "3167bb0197a59cd200780c6ea509f906c098b74beff13bcd8b63aa27098636c2",
+    "target_requirements.py": "1af0e510ee491117dfb63bbd962a1f6d07de5c86eca9a1482d1565626f59fe32"
+  }
+}

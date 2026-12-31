@@ -1,0 +1,4 @@
+# Exact compact model campaign input
+The manifest intentionally contains no invented releases or fixtures. Add one entry per family with the fields `family_id`, `file` (bundle JSON relative to this manifest) and `approved_bundle_digest` (independently approved canonical SHA-256). Each bundle must contain a release-specific equation deck, approved deck digest, publisher/release/license/locator and distinct independently sourced reference fixtures with slot IDs, complete parameters, expected outputs and documented tolerances.
+
+Run `python -m eda.compact_campaign manifest.json output_directory` and inspect each family's result and evidence hash. Missing or rejected bundles remain blocked. A supplied-reference comparison is not source authentication or manufacturing signoff. The 18 blocked families are D03-F04, F05, F06, F07, F09, F10, F11, F12, F13, F14, F15, F16, F18, F19, F21, F22, F23 and F24.

@@ -1,0 +1,71 @@
+{
+  "source": "Bio_Platform_3_18_FULL_MERGED_Global_Regulatory_SIT (1).zip",
+  "archive_root": "Bio_Platform_3_15/",
+  "files": {
+    "engineering_geometry/cad.py": {
+      "original_sha256": "2c2a40342e3c492f5c487b82bde16184c158636b9527e4dbabb39bc79c7dcc2c",
+      "ported_sha256": "2c2a40342e3c492f5c487b82bde16184c158636b9527e4dbabb39bc79c7dcc2c"
+    },
+    "cfd_core/errors.py": {
+      "original_sha256": "3445d8e5bf7643f1ad3be4bb1d1fd64bc0f1857f462906728d144aa1b2a23c00",
+      "ported_sha256": "3445d8e5bf7643f1ad3be4bb1d1fd64bc0f1857f462906728d144aa1b2a23c00"
+    },
+    "cfd_builtin/bcs_materials.py": {
+      "original_sha256": "1e43bbb59dcb41d0d5b14a4c8ce04e3d38d22581ec49b550058b85f8a1045a65",
+      "ported_sha256": "3ad6e533566fffd1940298f3890fbf01f04952ad77129cbfee67dd2040aaa8dd"
+    },
+    "cfd_builtin/fvm.py": {
+      "original_sha256": "8991e10988994a865c9eb797ef441ce81f2872e8e88962a0205b24befcb7b599",
+      "ported_sha256": "8991e10988994a865c9eb797ef441ce81f2872e8e88962a0205b24befcb7b599"
+    },
+    "cfd_builtin/linalg.py": {
+      "original_sha256": "f65831054a38f45db5cc363fe778aead1a2eace6aa3783c2f4c5f873ae8242d6",
+      "ported_sha256": "53087107676146229d010bcc57523ac5fcdeabe5b0c49eb9b2752f3e4ce63955"
+    },
+    "cfd_builtin/mesh.py": {
+      "original_sha256": "f09c44891746e2d626b99ddca9592cfe98027cf73f0682c40aa62f828e61594e",
+      "ported_sha256": "2bc5388bf4d2afb464afa38957e302bb9d9078b2457922250601d0d76cb6f9cc"
+    },
+    "cfd_builtin/fea.py": {
+      "original_sha256": "51c63c5013c579bfa6a6b3abcdf2d4442a36beecdf31594d792459ffafc68014",
+      "ported_sha256": "6f8489b2d845f07cd81d45c5c439fcae0d71f6eac03dfd4ae4dac36d3fb31429"
+    },
+    "cfd_builtin/fsi.py": {
+      "original_sha256": "1c47eeabeda9d307706085d8e846528bf33e42ac4facc390ed35afda8d2b5f9a",
+      "ported_sha256": "51c7c951d9841185eafab4e5a48f48aa9f9d16e73169df12a3676d0f20eb3f03"
+    },
+    "cfd_builtin/multiphase.py": {
+      "original_sha256": "58618ecce02bfcb75444add67013f30c766bb6832465e098a86c3579818f8d65",
+      "ported_sha256": "58618ecce02bfcb75444add67013f30c766bb6832465e098a86c3579818f8d65"
+    },
+    "cfd_builtin/transient.py": {
+      "original_sha256": "acf3810ab74d7b1d55ec22e8692cc077156edc8e27e707b5ba01c05eef46bfc5",
+      "ported_sha256": "acf3810ab74d7b1d55ec22e8692cc077156edc8e27e707b5ba01c05eef46bfc5"
+    },
+    "cfd_builtin/optuq.py": {
+      "original_sha256": "8cf485b63cd708d0f4bbf7e9ffc5bf8f6cf2579c89821969b84e9fcaeb596ef9",
+      "ported_sha256": "8cf485b63cd708d0f4bbf7e9ffc5bf8f6cf2579c89821969b84e9fcaeb596ef9"
+    },
+    "cfd_builtin/vv.py": {
+      "original_sha256": "77103488abc2ec241368006c385cec2baa39da4dcd22aec52d734161ca741d52",
+      "ported_sha256": "77103488abc2ec241368006c385cec2baa39da4dcd22aec52d734161ca741d52"
+    },
+    "cfd_builtin/qualification.py": {
+      "original_sha256": "97f2c206d084ab4334ac75cdf6540b1e10e6217bebbeb9ff16b0e95e4048cadd",
+      "ported_sha256": "ed468904b042a374dd56fc4b484ff8a312fc962d2904d6857c29b1fb6125cb68"
+    },
+    "geometry_solver/cad.py": {
+      "original_sha256": "bb3e123ecb4898f3e796fbea2099896274c9659ff9b8753e2b83091e580606c3",
+      "ported_sha256": "0a1a1b1c79ec2b188bff339bd5bd47d56eb8f1641446d39cf0ff496aade8836e"
+    },
+    "cfd_builtin/ns2d.py": {
+      "original_sha256": "820a1de2fb6d6e66676419163e1a59b4ad3f7c021fcd3a953d4a1578a1aa3a86",
+      "ported_sha256": "1ba058c3a0de1dff37cbdf1aaa6c738630d80b9b74776b220f61199208f1d75c"
+    },
+    "cfd_builtin/turbulence.py": {
+      "original_sha256": "7ffd7f553f7009e7f22fce3da090ad35ba841ab7313faa037c26ae9c6dd50c94",
+      "ported_sha256": "7ffd7f553f7009e7f22fce3da090ad35ba841ab7313faa037c26ae9c6dd50c94"
+    }
+  },
+  "note": "Spatial CAD and Bio finite-volume modules; namespaced imports. No claim of GPU Bio renderer found."
+}

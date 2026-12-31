@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ADR-01",
+    "decision": "Modular monolith plus isolated workers",
+    "description": "Prefer one versioned product/control plane and desktop local mode; compute isolation by process/container instead of hundreds of microservices.",
+    "rationale": "Simpler transactional revision and fast editor/solver integration; scale workers separately.",
+    "tradeoff": "Revisit if customer distribution/SLA requires separate services; interfaces stable."
+  },
+  {
+    "id": "ADR-02",
+    "decision": "Canonical design graph / immutable artifact store",
+    "description": "Versioned typed graph and content-addressed assets; derived artifacts never overwrite approved revisions.",
+    "rationale": "Cross-probe and complete lineage from RTL/net/geometry through solver and release.",
+    "tradeoff": "Requires migration and topology naming; no hidden data loss."
+  },
+  {
+    "id": "ADR-03",
+    "decision": "Hybrid geometry",
+    "description": "Integer hierarchy polygons for IC, precise B-rep/CSG for package, meshes exact-tagged, rendering tessellation separate.",
+    "rationale": "Preserve manufacturing dimensions and support 3D physics.",
+    "tradeoff": "Robust predicates, tolerance/time tradeoff; reject uncertain topology mappings."
+  },
+  {
+    "id": "ADR-04",
+    "decision": "Solver façade and explicit backend capabilities",
+    "description": "Domain facades and kernel route registry, C++ numerical and algorithm kernels, optional vetted adapters.",
+    "rationale": "Broad scope with controlled scientific validation; prevents unsupported methods silently substituting.",
+    "tradeoff": "External licenses/versions and failure mapping; advanced families need independent qualification."
+  },
+  {
+    "id": "ADR-05",
+    "decision": "No AI sign-off authority",
+    "description": "ML estimates and generated drafts are candidate proposals; core solver, independent QA and reviewer gates.",
+    "rationale": "Avoid unsupported numerical or safety claims and preserve original designs.",
+    "tradeoff": "Higher confirmation cost; track measured vs predicted separately."
+  },
+  {
+    "id": "ADR-06",
+    "decision": "Local-first with enterprise hosted option",
+    "description": "Desktop uses local artifact store and isolated local runners; hosted profile uses tenant-scoped DB/object store/queue.",
+    "rationale": "Protect confidential PDK/IP and permit large distributed compute.",
+    "tradeoff": "Test separate operating profiles; private network/entitlement required, migration planned."
+  },
+  {
+    "id": "ADR-07",
+    "decision": "Independent reference and evidence versioning",
+    "description": "Qualification requires fixture, reference independent of candidate, tolerance provenance and approved scope.",
+    "rationale": "80k allocation count separate from verified/qualified counts.",
+    "tradeoff": "Not all families can be qualified without licensed/calibrated data; backlog explicit."
+  },
+  {
+    "id": "ADR-08",
+    "decision": "Bounded interoperable formats",
+    "description": "Support declared versions/subsets with unit/layer/port mappings and loss diagnostics; original artifacts retained.",
+    "rationale": "Avoid copying proprietary data or asserting unsupported OEM compatibility.",
+    "tradeoff": "Rights and field test for each format, FPGA target and PDK."
+  }
+]

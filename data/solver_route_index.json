@@ -1,0 +1,1800 @@
+[
+  {
+    "route_label": "AC-LINEAR",
+    "family_ids": [
+      "D04-F11"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "AC-NOISE",
+    "family_ids": [
+      "D04-F17"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "AGENT-EVAL",
+    "family_ids": [
+      "D20-F10"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "AGENT-ORCH",
+    "family_ids": [
+      "D20-F08"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "AGENT-PLAN",
+    "family_ids": [
+      "D20-F07"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "AGENT-POLICY",
+    "family_ids": [
+      "D20-F09"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "ARBITRATION",
+    "family_ids": [
+      "D06-F06",
+      "D06-F07",
+      "D06-F08",
+      "D06-F09"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "BOOL-BDD",
+    "family_ids": [
+      "D05-F07"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "BOOL-ESPRESSO",
+    "family_ids": [
+      "D05-F06"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "BOOL-KMAP",
+    "family_ids": [
+      "D05-F04"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "BOOL-NORM",
+    "family_ids": [
+      "D05-F01"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "BOOL-POS",
+    "family_ids": [
+      "D05-F03"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "BOOL-QMC",
+    "family_ids": [
+      "D05-F05"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "BOOL-SOP",
+    "family_ids": [
+      "D05-F02"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "CACHE-FSM",
+    "family_ids": [
+      "D06-F12"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "CACHE-STATS",
+    "family_ids": [
+      "D06-F11"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "CAD-ASSEMBLY",
+    "family_ids": [
+      "D18-F19",
+      "D18-F20",
+      "D18-F21",
+      "D18-F22",
+      "D18-F23",
+      "D18-F24",
+      "D18-F25"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "CAD-BREP",
+    "family_ids": [
+      "D18-F03",
+      "D18-F04",
+      "D18-F05",
+      "D18-F10"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "CAD-DISPLAY",
+    "family_ids": [
+      "D18-F06"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "CAD-LAYOUT",
+    "family_ids": [
+      "D18-F01",
+      "D18-F02"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "CAD-PCB",
+    "family_ids": [
+      "D18-F13",
+      "D18-F14",
+      "D18-F15",
+      "D18-F16",
+      "D18-F17",
+      "D18-F18"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "CAD-SDF",
+    "family_ids": [
+      "D18-F11"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "CAD-SPATIAL",
+    "family_ids": [
+      "D18-F12"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "CALIBRATION",
+    "family_ids": [
+      "D04-F25"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "CFD-COUPLED",
+    "family_ids": [
+      "D15-F08"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "CFD-FVM",
+    "family_ids": [
+      "D15-F09",
+      "D15-F10",
+      "D15-F11"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "COSIM-EVENT",
+    "family_ids": [
+      "D04-F22"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "COUPLING",
+    "family_ids": [
+      "D15-F19"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "CTS-DELAY",
+    "family_ids": [
+      "D10-F16"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "CTS-OPT",
+    "family_ids": [
+      "D10-F19",
+      "D10-F20"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "CTS-TREE",
+    "family_ids": [
+      "D10-F17",
+      "D10-F18"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "DC-CONTINUATION",
+    "family_ids": [
+      "D04-F10"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "DEVICE-BJT",
+    "family_ids": [
+      "D03-F03",
+      "D03-F04",
+      "D03-F05",
+      "D03-F06",
+      "D03-F07"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "DEVICE-DIODE",
+    "family_ids": [
+      "D03-F01",
+      "D03-F02"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "DEVICE-JFET",
+    "family_ids": [
+      "D03-F20",
+      "D03-F21"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "DEVICE-MOS",
+    "family_ids": [
+      "D03-F08",
+      "D03-F09",
+      "D03-F10",
+      "D03-F11",
+      "D03-F12",
+      "D03-F13",
+      "D03-F14",
+      "D03-F15",
+      "D03-F16",
+      "D03-F17",
+      "D03-F18",
+      "D03-F19"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "DEVICE-POWER",
+    "family_ids": [
+      "D03-F22",
+      "D03-F23",
+      "D03-F24"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "DEVICE-VA",
+    "family_ids": [
+      "D03-F25"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "EIGEN-POLEZERO",
+    "family_ids": [
+      "D04-F20"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "EIGEN-QPOISSON",
+    "family_ids": [
+      "D01-F08"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "EM-BC",
+    "family_ids": [
+      "D14-F08",
+      "D14-F09",
+      "D14-F14"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "EM-BEM",
+    "family_ids": [
+      "D14-F04"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "EM-COUPLED",
+    "family_ids": [
+      "D14-F19"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "EM-EIGEN",
+    "family_ids": [
+      "D14-F06",
+      "D14-F07",
+      "D14-F18"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "EM-FDTD",
+    "family_ids": [
+      "D14-F02"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "EM-FEM",
+    "family_ids": [
+      "D14-F01"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "EM-FIT",
+    "family_ids": [
+      "D14-F05"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "EM-GREEN",
+    "family_ids": [
+      "D14-F11"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "EM-MATERIAL",
+    "family_ids": [
+      "D14-F15",
+      "D14-F16",
+      "D14-F17"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "EM-MOM",
+    "family_ids": [
+      "D14-F03"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "EM-NET",
+    "family_ids": [
+      "D14-F12"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "EM-POST",
+    "family_ids": [
+      "D14-F20"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "EM-QSTATIC",
+    "family_ids": [
+      "D14-F13"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "EM-TLM",
+    "family_ids": [
+      "D14-F10"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "EXT-C",
+    "family_ids": [
+      "D13-F03",
+      "D13-F04",
+      "D13-F05"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "EXT-L",
+    "family_ids": [
+      "D13-F06"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "EXT-R",
+    "family_ids": [
+      "D13-F01",
+      "D13-F02"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "EXT-RF",
+    "family_ids": [
+      "D13-F09",
+      "D13-F10"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "EXT-RLGC",
+    "family_ids": [
+      "D13-F07",
+      "D13-F08"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "FIELD-MAP",
+    "family_ids": [
+      "D15-F20"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "FLOORPLAN",
+    "family_ids": [
+      "D09-F01",
+      "D09-F02",
+      "D09-F03",
+      "D09-F04"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "FPGA-ECO",
+    "family_ids": [
+      "D08-F14",
+      "D08-F15"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "FPGA-INFER",
+    "family_ids": [
+      "D08-F04",
+      "D08-F05",
+      "D08-F06",
+      "D08-F07"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "FPGA-MAP",
+    "family_ids": [
+      "D08-F01"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "FPGA-PACK",
+    "family_ids": [
+      "D08-F02",
+      "D08-F03"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "FPGA-PLACE",
+    "family_ids": [
+      "D08-F08",
+      "D08-F09",
+      "D08-F10",
+      "D08-F12"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "FPGA-ROUTE",
+    "family_ids": [
+      "D08-F11",
+      "D08-F13"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "FSM",
+    "family_ids": [
+      "D05-F12"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "FSM-MEALY",
+    "family_ids": [
+      "D05-F13"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "FSM-MOORE",
+    "family_ids": [
+      "D05-F14"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "GENAI-ARTIFACT",
+    "family_ids": [
+      "D20-F02",
+      "D20-F03",
+      "D20-F04"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "GENAI-GRAPH",
+    "family_ids": [
+      "D20-F06"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "GENAI-RAG",
+    "family_ids": [
+      "D20-F01",
+      "D20-F05"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "GEOM-DIRECTIONAL",
+    "family_ids": [
+      "D02-F15",
+      "D02-F16"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "GEOM-LEVELSET",
+    "family_ids": [
+      "D02-F19",
+      "D02-F20",
+      "D02-F21",
+      "D02-F22",
+      "D02-F24"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "GEOM-OFFSET",
+    "family_ids": [
+      "D02-F14"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "GRAPH-AIG",
+    "family_ids": [
+      "D05-F08"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "GRAPH-DAG",
+    "family_ids": [
+      "D05-F11"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "GRAPH-XMG",
+    "family_ids": [
+      "D05-F09"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "HB-SPECTRAL",
+    "family_ids": [
+      "D04-F14"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "INTERFACE-SEGREGATION",
+    "family_ids": [
+      "D02-F13"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "KINETIC-ALD",
+    "family_ids": [
+      "D02-F18"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "KINETIC-CMP",
+    "family_ids": [
+      "D02-F23"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "KINETIC-OXIDE",
+    "family_ids": [
+      "D02-F08",
+      "D02-F09"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "LEGALIZE",
+    "family_ids": [
+      "D09-F17",
+      "D09-F18",
+      "D09-F20"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "LOGIC-4STATE",
+    "family_ids": [
+      "D05-F10"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "MAT-BGN",
+    "family_ids": [
+      "D01-F23"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "MC-BCA",
+    "family_ids": [
+      "D02-F06"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "MC-IMPLANT",
+    "family_ids": [
+      "D02-F07"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "MC-TRANSPORT",
+    "family_ids": [
+      "D01-F07"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "MECH-FEM",
+    "family_ids": [
+      "D15-F14",
+      "D15-F15",
+      "D15-F18"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "MECH-TIME",
+    "family_ids": [
+      "D15-F16",
+      "D15-F17"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "MEMORY-SIM",
+    "family_ids": [
+      "D06-F13"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "MESH-ADAPT",
+    "family_ids": [
+      "D18-F09"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "MESH-VOLUME",
+    "family_ids": [
+      "D18-F07",
+      "D18-F08"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "ML-ANOMALY",
+    "family_ids": [
+      "D19-F16"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "ML-CLUSTER",
+    "family_ids": [
+      "D19-F17"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "ML-GP",
+    "family_ids": [
+      "D19-F05"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "ML-GRAPH",
+    "family_ids": [
+      "D19-F11"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "ML-NN",
+    "family_ids": [
+      "D19-F10",
+      "D19-F12",
+      "D19-F14"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "ML-PHYS",
+    "family_ids": [
+      "D19-F13"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "ML-REG",
+    "family_ids": [
+      "D19-F01",
+      "D19-F02",
+      "D19-F03",
+      "D19-F04",
+      "D19-F09"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "ML-TRANSFORM",
+    "family_ids": [
+      "D19-F15"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "ML-TREE",
+    "family_ids": [
+      "D19-F06",
+      "D19-F07",
+      "D19-F08"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "MNA-DAE",
+    "family_ids": [
+      "D04-F01"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "MOBILITY-CT",
+    "family_ids": [
+      "D01-F19"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "MOBILITY-SURFACE",
+    "family_ids": [
+      "D01-F20"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "MOBILITY-VSAT",
+    "family_ids": [
+      "D01-F21"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "NEGF",
+    "family_ids": [
+      "D01-F10"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "NET-SI",
+    "family_ids": [
+      "D13-F11",
+      "D13-F12",
+      "D13-F13",
+      "D13-F14"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "NOC-GRAPH",
+    "family_ids": [
+      "D06-F04",
+      "D06-F05"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "NOC-SIM",
+    "family_ids": [
+      "D06-F03",
+      "D06-F10"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "NONLINEAR-HOMOTOPY",
+    "family_ids": [
+      "D04-F04",
+      "D04-F05"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "NONLINEAR-NEWTON",
+    "family_ids": [
+      "D04-F03"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "OPT-BO",
+    "family_ids": [
+      "D19-F18",
+      "D19-F19",
+      "D19-F20"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "OPT-EVOLUTION",
+    "family_ids": [
+      "D19-F21",
+      "D19-F22"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "OPT-RL",
+    "family_ids": [
+      "D19-F25"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "OPT-SEARCH",
+    "family_ids": [
+      "D19-F24"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "OPT-SWARM",
+    "family_ids": [
+      "D19-F23"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PARTITION",
+    "family_ids": [
+      "D09-F15",
+      "D09-F16"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PDE-AVALANCHE",
+    "family_ids": [
+      "D01-F25"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PDE-CONTINUITY",
+    "family_ids": [
+      "D01-F02"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PDE-DD",
+    "family_ids": [
+      "D01-F03"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PDE-DG",
+    "family_ids": [
+      "D01-F09"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PDE-DIFFUSION",
+    "family_ids": [
+      "D02-F01",
+      "D02-F02"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PDE-ENERGY",
+    "family_ids": [
+      "D01-F04"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PDE-HYDRO",
+    "family_ids": [
+      "D01-F05"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PDE-POISSON",
+    "family_ids": [
+      "D01-F01"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PDE-REACTION",
+    "family_ids": [
+      "D02-F03",
+      "D02-F11",
+      "D02-F12",
+      "D02-F17"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PDN-AC",
+    "family_ids": [
+      "D12-F16"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PDN-DC",
+    "family_ids": [
+      "D12-F14"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PDN-TRANSIENT",
+    "family_ids": [
+      "D12-F15"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PERF-ROOFLINE",
+    "family_ids": [
+      "D06-F14"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PLACE-ANALYTIC",
+    "family_ids": [
+      "D09-F05",
+      "D09-F06",
+      "D09-F07",
+      "D09-F08"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PLACE-CONSTRAINT",
+    "family_ids": [
+      "D09-F14"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PLACE-COST",
+    "family_ids": [
+      "D09-F09",
+      "D09-F10",
+      "D09-F11",
+      "D09-F12",
+      "D09-F13"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PLACE-ECO",
+    "family_ids": [
+      "D09-F19"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PPA-BUDGET",
+    "family_ids": [
+      "D06-F15"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PROFILE-ANALYTIC",
+    "family_ids": [
+      "D02-F04"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PROFILE-PEARSON",
+    "family_ids": [
+      "D02-F05"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PSS-AC",
+    "family_ids": [
+      "D04-F15"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PSS-NOISE",
+    "family_ids": [
+      "D04-F16"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PSS-SHOOT",
+    "family_ids": [
+      "D04-F13"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PWR-ACTIVITY",
+    "family_ids": [
+      "D12-F05",
+      "D12-F06",
+      "D12-F07",
+      "D12-F08"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PWR-DOMAIN",
+    "family_ids": [
+      "D12-F10"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PWR-FORMULA",
+    "family_ids": [
+      "D12-F01",
+      "D12-F11"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PWR-LEAK",
+    "family_ids": [
+      "D12-F03",
+      "D12-F04",
+      "D12-F13"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PWR-LIB",
+    "family_ids": [
+      "D12-F02",
+      "D12-F09"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "PWR-OPT",
+    "family_ids": [
+      "D12-F12",
+      "D12-F17",
+      "D12-F18",
+      "D12-F19",
+      "D12-F20"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "QUEUE",
+    "family_ids": [
+      "D06-F02"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "RATE-AUGER",
+    "family_ids": [
+      "D01-F12"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "RATE-BTBT",
+    "family_ids": [
+      "D01-F16"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "RATE-IMPACT",
+    "family_ids": [
+      "D01-F15"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "RATE-LIFETIME",
+    "family_ids": [
+      "D01-F24"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "RATE-OPTICAL",
+    "family_ids": [
+      "D01-F14"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "RATE-RAD",
+    "family_ids": [
+      "D01-F13"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "RATE-SRH",
+    "family_ids": [
+      "D01-F11"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "RATE-TAT",
+    "family_ids": [
+      "D01-F17"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "REL-AGING",
+    "family_ids": [
+      "D17-F03",
+      "D17-F04",
+      "D17-F05"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "REL-FATIGUE",
+    "family_ids": [
+      "D17-F09",
+      "D17-F10",
+      "D17-F11",
+      "D17-F12"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "REL-LIFE",
+    "family_ids": [
+      "D17-F01",
+      "D17-F08"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "REL-MC",
+    "family_ids": [
+      "D17-F17",
+      "D17-F18"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "REL-MISMATCH",
+    "family_ids": [
+      "D17-F16"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "REL-STAT",
+    "family_ids": [
+      "D17-F06",
+      "D17-F07",
+      "D17-F20"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "REL-STRESS",
+    "family_ids": [
+      "D17-F02"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "REL-SURROGATE",
+    "family_ids": [
+      "D17-F19"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "REL-YIELD",
+    "family_ids": [
+      "D17-F13",
+      "D17-F14",
+      "D17-F15"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "ROM-PASSIVE",
+    "family_ids": [
+      "D13-F15"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "ROM-STATE",
+    "family_ids": [
+      "D04-F24"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "ROUTE-CONGESTION",
+    "family_ids": [
+      "D10-F07"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "ROUTE-CONSTRAINT",
+    "family_ids": [
+      "D10-F12",
+      "D10-F13",
+      "D10-F14"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "ROUTE-COST",
+    "family_ids": [
+      "D10-F11"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "ROUTE-ECO",
+    "family_ids": [
+      "D10-F08"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "ROUTE-FLOW",
+    "family_ids": [
+      "D10-F06"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "ROUTE-GEOM",
+    "family_ids": [
+      "D10-F10"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "ROUTE-GRAPH",
+    "family_ids": [
+      "D10-F01",
+      "D10-F02",
+      "D10-F03",
+      "D10-F09",
+      "D10-F15"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "ROUTE-STEINER",
+    "family_ids": [
+      "D10-F04",
+      "D10-F05"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "RTL-ANALYSIS",
+    "family_ids": [
+      "D05-F17",
+      "D05-F18",
+      "D05-F19"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "RTL-GRAPH",
+    "family_ids": [
+      "D05-F16"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "RTL-SCHEDULE",
+    "family_ids": [
+      "D05-F20"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "RTL-STATE",
+    "family_ids": [
+      "D05-F15"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "SENS-ADJOINT",
+    "family_ids": [
+      "D04-F21"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "SOURCE-PWL",
+    "family_ids": [
+      "D04-F23"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "SPARSE-DIRECT",
+    "family_ids": [
+      "D04-F02"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "STA-CHECK",
+    "family_ids": [
+      "D11-F02",
+      "D11-F03",
+      "D11-F04"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "STA-CLOCK",
+    "family_ids": [
+      "D11-F05",
+      "D11-F06"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "STA-GRAPH",
+    "family_ids": [
+      "D11-F01"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "STA-LIB",
+    "family_ids": [
+      "D11-F07",
+      "D11-F08",
+      "D11-F09"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "STA-RC",
+    "family_ids": [
+      "D11-F10",
+      "D11-F11"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "STA-SCENARIO",
+    "family_ids": [
+      "D11-F12"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "STA-STAT",
+    "family_ids": [
+      "D11-F15"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "STA-VARIATION",
+    "family_ids": [
+      "D11-F13",
+      "D11-F14"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "STAT-FERMI",
+    "family_ids": [
+      "D01-F18"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "STAT-IONIZATION",
+    "family_ids": [
+      "D01-F22"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "STAT-PROCESS",
+    "family_ids": [
+      "D02-F25"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "SYN-AIG",
+    "family_ids": [
+      "D07-F02",
+      "D07-F03",
+      "D07-F04"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "SYN-CUT",
+    "family_ids": [
+      "D07-F06"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "SYN-ECO",
+    "family_ids": [
+      "D07-F20"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "SYN-FACTOR",
+    "family_ids": [
+      "D07-F05"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "SYN-LOWPOWER",
+    "family_ids": [
+      "D07-F15",
+      "D07-F16"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "SYN-MAP",
+    "family_ids": [
+      "D07-F07",
+      "D07-F08",
+      "D07-F09"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "SYN-PHYSICAL",
+    "family_ids": [
+      "D07-F10",
+      "D07-F11",
+      "D07-F18",
+      "D07-F19"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "SYN-RETIME",
+    "family_ids": [
+      "D07-F13"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "SYN-REWRITE",
+    "family_ids": [
+      "D07-F01",
+      "D07-F12"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "SYN-SCHEDULE",
+    "family_ids": [
+      "D07-F17"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "SYN-SEQ",
+    "family_ids": [
+      "D07-F14"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "THERM-BC",
+    "family_ids": [
+      "D15-F05",
+      "D15-F06",
+      "D15-F07",
+      "D15-F12"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "THERM-FEM",
+    "family_ids": [
+      "D15-F01",
+      "D15-F03"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "THERM-ROM",
+    "family_ids": [
+      "D15-F04",
+      "D15-F13"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "THERM-TIME",
+    "family_ids": [
+      "D15-F02"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "THERMAL-BUDGET",
+    "family_ids": [
+      "D02-F10"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "TIME-BDF",
+    "family_ids": [
+      "D04-F08"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "TIME-CONTROL",
+    "family_ids": [
+      "D04-F09"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "TIME-DAE",
+    "family_ids": [
+      "D04-F12"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "TIME-IMPLICIT",
+    "family_ids": [
+      "D04-F06",
+      "D04-F07"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "TIME-NOISE",
+    "family_ids": [
+      "D04-F18"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "TLM",
+    "family_ids": [
+      "D06-F01"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "TRANSPORT-BTE",
+    "family_ids": [
+      "D01-F06"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "VERIFY-ATPG",
+    "family_ids": [
+      "D16-F16",
+      "D16-F17"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "VERIFY-AUTOMATON",
+    "family_ids": [
+      "D16-F05"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "VERIFY-COVER",
+    "family_ids": [
+      "D16-F04"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "VERIFY-CROSS",
+    "family_ids": [
+      "D16-F12",
+      "D16-F13"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "VERIFY-CYCLE",
+    "family_ids": [
+      "D16-F02"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "VERIFY-DFT",
+    "family_ids": [
+      "D16-F18"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "VERIFY-DRC",
+    "family_ids": [
+      "D16-F19"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "VERIFY-EQUIV",
+    "family_ids": [
+      "D16-F10",
+      "D16-F11"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "VERIFY-EVENT",
+    "family_ids": [
+      "D16-F01"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "VERIFY-FAULT",
+    "family_ids": [
+      "D16-F14",
+      "D16-F15"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "VERIFY-LVS",
+    "family_ids": [
+      "D16-F20"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "VERIFY-PROOF",
+    "family_ids": [
+      "D16-F08",
+      "D16-F09"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "VERIFY-SAT",
+    "family_ids": [
+      "D16-F03",
+      "D16-F06"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "VERIFY-SMT",
+    "family_ids": [
+      "D16-F07"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  },
+  {
+    "route_label": "VOLTERRA",
+    "family_ids": [
+      "D04-F19"
+    ],
+    "status": "Proposed route label, not an implemented kernel"
+  }
+]

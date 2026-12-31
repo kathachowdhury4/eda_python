@@ -1,0 +1,52 @@
+[
+  {
+    "id": "P01",
+    "name": "Nominal reference",
+    "description": "baseline operating condition or standard fixture"
+  },
+  {
+    "id": "P02",
+    "name": "Lower-bound regime",
+    "description": "low admissible input/operating boundary, if meaningful"
+  },
+  {
+    "id": "P03",
+    "name": "Upper-bound regime",
+    "description": "high admissible input/operating boundary, if meaningful"
+  },
+  {
+    "id": "P04",
+    "name": "Parameter sensitivity",
+    "description": "one admissible parameter perturbed within specified bounds"
+  },
+  {
+    "id": "P05",
+    "name": "Scale and geometry",
+    "description": "geometry, graph size or problem complexity varied when applicable"
+  },
+  {
+    "id": "P06",
+    "name": "Discretization or numerical controls",
+    "description": "mesh, time-step, tolerance, iteration or abstraction controls"
+  },
+  {
+    "id": "P07",
+    "name": "Variation and uncertainty",
+    "description": "calibrated distribution, seeded perturbation or uncertainty regime"
+  },
+  {
+    "id": "P08",
+    "name": "Boundary and constraint changes",
+    "description": "valid alternate boundary condition, constraint or workload"
+  },
+  {
+    "id": "P09",
+    "name": "Coupled or integration case",
+    "description": "compatible multi-domain interface, composition or correlated subsystem case"
+  },
+  {
+    "id": "P10",
+    "name": "Robustness and independent benchmark",
+    "description": "known reference, holdout, error condition or regression fixture"
+  }
+]

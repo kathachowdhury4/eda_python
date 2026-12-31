@@ -1,0 +1,70 @@
+{
+  "source": "CFD_Engineering_2_1_Complete (1).zip / CFD_Engineering_2_1_Source_Code.zip",
+  "files": {
+    "flow3d/errors.py": {
+      "original_sha256": "7d2753310da5a9cac7a9fe81ee28fa2c73a336319e2ed655554a4f6e5680749f",
+      "ported_sha256": "ea069d57aecadd363476323b9cf785894cacb2543d61f5ce3f19c9aa8bb03788"
+    },
+    "flow3d/selector.py": {
+      "original_sha256": "9f5e1076e40a068620da43aeac1632d09812bd98cd278921c6444fe34b1fecc8",
+      "ported_sha256": "9f5e1076e40a068620da43aeac1632d09812bd98cd278921c6444fe34b1fecc8"
+    },
+    "flow3d/output.py": {
+      "original_sha256": "523a4b8b8b9f3f2cad3b9134c79b7e8a23391ba6805d31c1b709657d7fa6a67a",
+      "ported_sha256": "523a4b8b8b9f3f2cad3b9134c79b7e8a23391ba6805d31c1b709657d7fa6a67a"
+    },
+    "flow3d/case.py": {
+      "original_sha256": "c1c6065e2b482c3b95427cfce8d152f95ae3af88ba2f2e4cb3f6c215c421c624",
+      "ported_sha256": "c1c6065e2b482c3b95427cfce8d152f95ae3af88ba2f2e4cb3f6c215c421c624"
+    },
+    "flow3d/__init__.py": {
+      "original_sha256": "e865527140182fc7ed8d095e2a161829a49980d6f90af020818e49e91fa05fe8",
+      "ported_sha256": "e865527140182fc7ed8d095e2a161829a49980d6f90af020818e49e91fa05fe8"
+    },
+    "flow3d/walls.py": {
+      "original_sha256": "de45e48b70f5f36dc9868ba1b0a7d4bd329c999c13f265ef7d1988c554dcee2f",
+      "ported_sha256": "de45e48b70f5f36dc9868ba1b0a7d4bd329c999c13f265ef7d1988c554dcee2f"
+    },
+    "flow3d/geometry.py": {
+      "original_sha256": "555a4dd5c010a647f0cc505b6ef5c2953e7a615cd0096b2a805ca8cc72846265",
+      "ported_sha256": "ff8b340cbf4a1bcb2294cf385a5483fd58ca16ea781ca40bb4b403ab91aef851"
+    },
+    "flow3d/grid.py": {
+      "original_sha256": "cfe6484c83c833381cc2a6bb5402cc47e439e6c44c4aaa6d7d6a723c9ccd1c6e",
+      "ported_sha256": "cfe6484c83c833381cc2a6bb5402cc47e439e6c44c4aaa6d7d6a723c9ccd1c6e"
+    },
+    "flow3d/solver.py": {
+      "original_sha256": "3cf6d9dd428b5c8aa8666750292399e08c2ca3f62331059d24850e2b9f98db62",
+      "ported_sha256": "79f17c94560cf570b30cd2d7d719ab07617aaef15bb6def315a064a62b791e38"
+    },
+    "flow3d/run.py": {
+      "original_sha256": "8c393fe0c99c755fc6422fa26bb510d571717018e64d0748445670ccdb9d41f2",
+      "ported_sha256": "8c393fe0c99c755fc6422fa26bb510d571717018e64d0748445670ccdb9d41f2"
+    },
+    "flow3d/linear.py": {
+      "original_sha256": "0c29deafe5dd351aed32250de81ab83d04916f133863c8039a1aa23e394a6f72",
+      "ported_sha256": "0c29deafe5dd351aed32250de81ab83d04916f133863c8039a1aa23e394a6f72"
+    },
+    "flow3d/shapes.py": {
+      "original_sha256": "7a92f73ec72e6c7c743ae1714e0e0733d6100c982f2a257f8cefd5414e95fdec",
+      "ported_sha256": "a52d444ea443163a2ecfc7a04883e66f5da6dda034c09fc1990ffdd7e5cf52b4"
+    },
+    "flow3d/benchmarks.py": {
+      "original_sha256": "6be482f4c966a0a3a9851efd1bfd0e791e09660b9fa7f2d008fd54a4729c8cec",
+      "ported_sha256": "6be482f4c966a0a3a9851efd1bfd0e791e09660b9fa7f2d008fd54a4729c8cec"
+    },
+    "cfd_core/errors.py": {
+      "original_sha256": "3445d8e5bf7643f1ad3be4bb1d1fd64bc0f1857f462906728d144aa1b2a23c00",
+      "ported_sha256": "3445d8e5bf7643f1ad3be4bb1d1fd64bc0f1857f462906728d144aa1b2a23c00"
+    },
+    "mesh3d/tet.py": {
+      "original_sha256": "b5294c56c38485a2683e2a4f9c6a586a2893bde9fd556b050beb5806f93c0b20",
+      "ported_sha256": "a7fac4bcfa72f7f2cf51b6f68109a6604fa656afd935f812b653885f9a2b814c"
+    },
+    "fv3d/sa.py": {
+      "original_sha256": "5e4547a07da111888bc705e158a648fd91f2a09e5be8c9bf24b040983ccaa2a6",
+      "ported_sha256": "5e4547a07da111888bc705e158a648fd91f2a09e5be8c9bf24b040983ccaa2a6"
+    }
+  },
+  "modifications": "Namespaced imports and host logger; optional CADQuery is not installed/qualified."
+}

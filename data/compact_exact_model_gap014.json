@@ -1,0 +1,416 @@
+[
+  {
+    "family_id": "D03-F04",
+    "model_name": "Gummel-Poon BJT",
+    "design_id": "DD-D03-F04",
+    "brd_ids": [
+      "FR-D03-01",
+      "FR-D03-02",
+      "FR-D03-03",
+      "FR-D03-04",
+      "FR-D03-05"
+    ],
+    "slot_count": 10000,
+    "status": "exact_model_deck_and_reference_bundle_missing",
+    "required_inputs": [
+      "specific model release/version",
+      "authorized equation source and license",
+      "parameter ranges and units",
+      "model card or process data",
+      "independent per-slot reference fixtures"
+    ],
+    "engine": "eda.compact_grid.CompactGridBundle",
+    "family_adapter": "eda/family_modules/d03_f04.py"
+  },
+  {
+    "family_id": "D03-F05",
+    "model_name": "VBIC bipolar model",
+    "design_id": "DD-D03-F05",
+    "brd_ids": [
+      "FR-D03-01",
+      "FR-D03-02",
+      "FR-D03-03",
+      "FR-D03-04",
+      "FR-D03-05"
+    ],
+    "slot_count": 10000,
+    "status": "exact_model_deck_and_reference_bundle_missing",
+    "required_inputs": [
+      "specific model release/version",
+      "authorized equation source and license",
+      "parameter ranges and units",
+      "model card or process data",
+      "independent per-slot reference fixtures"
+    ],
+    "engine": "eda.compact_grid.CompactGridBundle",
+    "family_adapter": "eda/family_modules/d03_f05.py"
+  },
+  {
+    "family_id": "D03-F06",
+    "model_name": "HICUM bipolar model",
+    "design_id": "DD-D03-F06",
+    "brd_ids": [
+      "FR-D03-01",
+      "FR-D03-02",
+      "FR-D03-03",
+      "FR-D03-04",
+      "FR-D03-05"
+    ],
+    "slot_count": 10000,
+    "status": "exact_model_deck_and_reference_bundle_missing",
+    "required_inputs": [
+      "specific model release/version",
+      "authorized equation source and license",
+      "parameter ranges and units",
+      "model card or process data",
+      "independent per-slot reference fixtures"
+    ],
+    "engine": "eda.compact_grid.CompactGridBundle",
+    "family_adapter": "eda/family_modules/d03_f06.py"
+  },
+  {
+    "family_id": "D03-F07",
+    "model_name": "Mextram bipolar model",
+    "design_id": "DD-D03-F07",
+    "brd_ids": [
+      "FR-D03-01",
+      "FR-D03-02",
+      "FR-D03-03",
+      "FR-D03-04",
+      "FR-D03-05"
+    ],
+    "slot_count": 10000,
+    "status": "exact_model_deck_and_reference_bundle_missing",
+    "required_inputs": [
+      "specific model release/version",
+      "authorized equation source and license",
+      "parameter ranges and units",
+      "model card or process data",
+      "independent per-slot reference fixtures"
+    ],
+    "engine": "eda.compact_grid.CompactGridBundle",
+    "family_adapter": "eda/family_modules/d03_f07.py"
+  },
+  {
+    "family_id": "D03-F09",
+    "model_name": "MOS2 compact model",
+    "design_id": "DD-D03-F09",
+    "brd_ids": [
+      "FR-D03-01",
+      "FR-D03-02",
+      "FR-D03-03",
+      "FR-D03-04",
+      "FR-D03-05"
+    ],
+    "slot_count": 10000,
+    "status": "exact_model_deck_and_reference_bundle_missing",
+    "required_inputs": [
+      "specific model release/version",
+      "authorized equation source and license",
+      "parameter ranges and units",
+      "model card or process data",
+      "independent per-slot reference fixtures"
+    ],
+    "engine": "eda.compact_grid.CompactGridBundle",
+    "family_adapter": "eda/family_modules/d03_f09.py"
+  },
+  {
+    "family_id": "D03-F10",
+    "model_name": "MOS3 compact model",
+    "design_id": "DD-D03-F10",
+    "brd_ids": [
+      "FR-D03-01",
+      "FR-D03-02",
+      "FR-D03-03",
+      "FR-D03-04",
+      "FR-D03-05"
+    ],
+    "slot_count": 10000,
+    "status": "exact_model_deck_and_reference_bundle_missing",
+    "required_inputs": [
+      "specific model release/version",
+      "authorized equation source and license",
+      "parameter ranges and units",
+      "model card or process data",
+      "independent per-slot reference fixtures"
+    ],
+    "engine": "eda.compact_grid.CompactGridBundle",
+    "family_adapter": "eda/family_modules/d03_f10.py"
+  },
+  {
+    "family_id": "D03-F11",
+    "model_name": "BSIM3 bulk MOS",
+    "design_id": "DD-D03-F11",
+    "brd_ids": [
+      "FR-D03-01",
+      "FR-D03-02",
+      "FR-D03-03",
+      "FR-D03-04",
+      "FR-D03-05"
+    ],
+    "slot_count": 10000,
+    "status": "exact_model_deck_and_reference_bundle_missing",
+    "required_inputs": [
+      "specific model release/version",
+      "authorized equation source and license",
+      "parameter ranges and units",
+      "model card or process data",
+      "independent per-slot reference fixtures"
+    ],
+    "engine": "eda.compact_grid.CompactGridBundle",
+    "family_adapter": "eda/family_modules/d03_f11.py"
+  },
+  {
+    "family_id": "D03-F12",
+    "model_name": "BSIM4 bulk MOS",
+    "design_id": "DD-D03-F12",
+    "brd_ids": [
+      "FR-D03-01",
+      "FR-D03-02",
+      "FR-D03-03",
+      "FR-D03-04",
+      "FR-D03-05"
+    ],
+    "slot_count": 10000,
+    "status": "exact_model_deck_and_reference_bundle_missing",
+    "required_inputs": [
+      "specific model release/version",
+      "authorized equation source and license",
+      "parameter ranges and units",
+      "model card or process data",
+      "independent per-slot reference fixtures"
+    ],
+    "engine": "eda.compact_grid.CompactGridBundle",
+    "family_adapter": "eda/family_modules/d03_f12.py"
+  },
+  {
+    "family_id": "D03-F13",
+    "model_name": "BSIM-BULK",
+    "design_id": "DD-D03-F13",
+    "brd_ids": [
+      "FR-D03-01",
+      "FR-D03-02",
+      "FR-D03-03",
+      "FR-D03-04",
+      "FR-D03-05"
+    ],
+    "slot_count": 10000,
+    "status": "exact_model_deck_and_reference_bundle_missing",
+    "required_inputs": [
+      "specific model release/version",
+      "authorized equation source and license",
+      "parameter ranges and units",
+      "model card or process data",
+      "independent per-slot reference fixtures"
+    ],
+    "engine": "eda.compact_grid.CompactGridBundle",
+    "family_adapter": "eda/family_modules/d03_f13.py"
+  },
+  {
+    "family_id": "D03-F14",
+    "model_name": "BSIM-CMG multigate",
+    "design_id": "DD-D03-F14",
+    "brd_ids": [
+      "FR-D03-01",
+      "FR-D03-02",
+      "FR-D03-03",
+      "FR-D03-04",
+      "FR-D03-05"
+    ],
+    "slot_count": 10000,
+    "status": "exact_model_deck_and_reference_bundle_missing",
+    "required_inputs": [
+      "specific model release/version",
+      "authorized equation source and license",
+      "parameter ranges and units",
+      "model card or process data",
+      "independent per-slot reference fixtures"
+    ],
+    "engine": "eda.compact_grid.CompactGridBundle",
+    "family_adapter": "eda/family_modules/d03_f14.py"
+  },
+  {
+    "family_id": "D03-F15",
+    "model_name": "BSIM-IMG independent multigate",
+    "design_id": "DD-D03-F15",
+    "brd_ids": [
+      "FR-D03-01",
+      "FR-D03-02",
+      "FR-D03-03",
+      "FR-D03-04",
+      "FR-D03-05"
+    ],
+    "slot_count": 10000,
+    "status": "exact_model_deck_and_reference_bundle_missing",
+    "required_inputs": [
+      "specific model release/version",
+      "authorized equation source and license",
+      "parameter ranges and units",
+      "model card or process data",
+      "independent per-slot reference fixtures"
+    ],
+    "engine": "eda.compact_grid.CompactGridBundle",
+    "family_adapter": "eda/family_modules/d03_f15.py"
+  },
+  {
+    "family_id": "D03-F16",
+    "model_name": "BSIM-SOI",
+    "design_id": "DD-D03-F16",
+    "brd_ids": [
+      "FR-D03-01",
+      "FR-D03-02",
+      "FR-D03-03",
+      "FR-D03-04",
+      "FR-D03-05"
+    ],
+    "slot_count": 10000,
+    "status": "exact_model_deck_and_reference_bundle_missing",
+    "required_inputs": [
+      "specific model release/version",
+      "authorized equation source and license",
+      "parameter ranges and units",
+      "model card or process data",
+      "independent per-slot reference fixtures"
+    ],
+    "engine": "eda.compact_grid.CompactGridBundle",
+    "family_adapter": "eda/family_modules/d03_f16.py"
+  },
+  {
+    "family_id": "D03-F18",
+    "model_name": "PSP surface-potential MOS",
+    "design_id": "DD-D03-F18",
+    "brd_ids": [
+      "FR-D03-01",
+      "FR-D03-02",
+      "FR-D03-03",
+      "FR-D03-04",
+      "FR-D03-05"
+    ],
+    "slot_count": 10000,
+    "status": "exact_model_deck_and_reference_bundle_missing",
+    "required_inputs": [
+      "specific model release/version",
+      "authorized equation source and license",
+      "parameter ranges and units",
+      "model card or process data",
+      "independent per-slot reference fixtures"
+    ],
+    "engine": "eda.compact_grid.CompactGridBundle",
+    "family_adapter": "eda/family_modules/d03_f18.py"
+  },
+  {
+    "family_id": "D03-F19",
+    "model_name": "HiSIM compact MOS",
+    "design_id": "DD-D03-F19",
+    "brd_ids": [
+      "FR-D03-01",
+      "FR-D03-02",
+      "FR-D03-03",
+      "FR-D03-04",
+      "FR-D03-05"
+    ],
+    "slot_count": 10000,
+    "status": "exact_model_deck_and_reference_bundle_missing",
+    "required_inputs": [
+      "specific model release/version",
+      "authorized equation source and license",
+      "parameter ranges and units",
+      "model card or process data",
+      "independent per-slot reference fixtures"
+    ],
+    "engine": "eda.compact_grid.CompactGridBundle",
+    "family_adapter": "eda/family_modules/d03_f19.py"
+  },
+  {
+    "family_id": "D03-F21",
+    "model_name": "Parker-Skellern JFET",
+    "design_id": "DD-D03-F21",
+    "brd_ids": [
+      "FR-D03-01",
+      "FR-D03-02",
+      "FR-D03-03",
+      "FR-D03-04",
+      "FR-D03-05"
+    ],
+    "slot_count": 10000,
+    "status": "exact_model_deck_and_reference_bundle_missing",
+    "required_inputs": [
+      "specific model release/version",
+      "authorized equation source and license",
+      "parameter ranges and units",
+      "model card or process data",
+      "independent per-slot reference fixtures"
+    ],
+    "engine": "eda.compact_grid.CompactGridBundle",
+    "family_adapter": "eda/family_modules/d03_f21.py"
+  },
+  {
+    "family_id": "D03-F22",
+    "model_name": "VDMOS compact model",
+    "design_id": "DD-D03-F22",
+    "brd_ids": [
+      "FR-D03-01",
+      "FR-D03-02",
+      "FR-D03-03",
+      "FR-D03-04",
+      "FR-D03-05"
+    ],
+    "slot_count": 10000,
+    "status": "exact_model_deck_and_reference_bundle_missing",
+    "required_inputs": [
+      "specific model release/version",
+      "authorized equation source and license",
+      "parameter ranges and units",
+      "model card or process data",
+      "independent per-slot reference fixtures"
+    ],
+    "engine": "eda.compact_grid.CompactGridBundle",
+    "family_adapter": "eda/family_modules/d03_f22.py"
+  },
+  {
+    "family_id": "D03-F23",
+    "model_name": "HEMT compact model",
+    "design_id": "DD-D03-F23",
+    "brd_ids": [
+      "FR-D03-01",
+      "FR-D03-02",
+      "FR-D03-03",
+      "FR-D03-04",
+      "FR-D03-05"
+    ],
+    "slot_count": 10000,
+    "status": "exact_model_deck_and_reference_bundle_missing",
+    "required_inputs": [
+      "specific model release/version",
+      "authorized equation source and license",
+      "parameter ranges and units",
+      "model card or process data",
+      "independent per-slot reference fixtures"
+    ],
+    "engine": "eda.compact_grid.CompactGridBundle",
+    "family_adapter": "eda/family_modules/d03_f23.py"
+  },
+  {
+    "family_id": "D03-F24",
+    "model_name": "IGBT compact model",
+    "design_id": "DD-D03-F24",
+    "brd_ids": [
+      "FR-D03-01",
+      "FR-D03-02",
+      "FR-D03-03",
+      "FR-D03-04",
+      "FR-D03-05"
+    ],
+    "slot_count": 10000,
+    "status": "exact_model_deck_and_reference_bundle_missing",
+    "required_inputs": [
+      "specific model release/version",
+      "authorized equation source and license",
+      "parameter ranges and units",
+      "model card or process data",
+      "independent per-slot reference fixtures"
+    ],
+    "engine": "eda.compact_grid.CompactGridBundle",
+    "family_adapter": "eda/family_modules/d03_f24.py"
+  }
+]

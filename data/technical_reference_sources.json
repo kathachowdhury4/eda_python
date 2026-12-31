@@ -1,0 +1,70 @@
+[
+  {
+    "title": "BRD v1.0",
+    "locator": "EDA_80000_Model_Integrated_BRD.docx (saved source revision 0) — primary controlling business baseline"
+  },
+  {
+    "title": "Allocation register v1.0",
+    "locator": "EDA_80000_Model_Planning_Register.zip (saved source revision 0) — requirement, model, use-case and benchmark IDs"
+  },
+  {
+    "title": "PETSc nonlinear/linear solver interface",
+    "locator": "https://petsc.org/release/manualpages/SNES/"
+  },
+  {
+    "title": "Gmsh geometry/mesh documentation",
+    "locator": "https://www.gmsh.info/doc/texinfo/gmsh.html"
+  },
+  {
+    "title": "Open CASCADE geometry and exchange documentation",
+    "locator": "https://dev.opencascade.org/sites/default/files/pdf/release_notes_7.4.0.pdf"
+  },
+  {
+    "title": "MFEM finite element examples",
+    "locator": "https://mfem.org/getting-started/"
+  },
+  {
+    "title": "Meep FDTD reference",
+    "locator": "https://meep.readthedocs.io/en/master/Introduction/"
+  },
+  {
+    "title": "ngspice model and simulation reference",
+    "locator": "https://ngspice.sourceforge.io/spdevs.html"
+  },
+  {
+    "title": "ngspice interoperability features",
+    "locator": "https://ngspice.sourceforge.io/extras.html"
+  },
+  {
+    "title": "OpenROAD reference flow tooling",
+    "locator": "https://openroad-flow-scripts.readthedocs.io/en/latest/user/BuildWithPrebuilt.html"
+  },
+  {
+    "title": "Yosys synthesis reference",
+    "locator": "https://yosyshq.readthedocs.io/_/downloads/yosys/en/0.34/pdf/"
+  },
+  {
+    "title": "Verilator compiled simulation overview",
+    "locator": "https://verilator.org/guide/latest/overview.html"
+  },
+  {
+    "title": "HDF5 chunked data",
+    "locator": "https://portal.hdfgroup.org/documentation/hdf5/latest/hdf5_chunking.html"
+  },
+  {
+    "title": "Grouped validation methodology",
+    "locator": "https://scikit-learn.org/stable/modules/cross_validation.html"
+  },
+  {
+    "title": "ONNX Runtime inference API",
+    "locator": "https://onnxruntime.ai/docs/api/python/api_summary"
+  },
+  {
+    "title": "MCP transport authorization reference (optional adapter)",
+    "locator": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+  },
+  {
+    "title": "OpenTelemetry signals",
+    "locator": "https://opentelemetry.io/docs/concepts/signals/"
+  }
+]

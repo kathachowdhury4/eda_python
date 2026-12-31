@@ -1,0 +1,67 @@
+[
+  {
+    "entity": "project / revision",
+    "fields": "project_id UUID; tenant_id; branch; revision_id; parent_revision; root_graph_digest; row_version; state",
+    "invariants": "PK project/revision; unique branch head per project; optimistic row version; released immutable."
+  },
+  {
+    "entity": "design_object / design_edge",
+    "fields": "revision_id; object_id; kind; parent_id; data_digest; frame_id; unit_system; edge_type; source; target",
+    "invariants": "Composite key revision/object; graph edges same revision unless explicit linked view; indexes hierarchy/net."
+  },
+  {
+    "entity": "technology / material / rule",
+    "fields": "technology_id/version; source_digest; entitlement_id; layer/purpose map; units; card/library/rule digest; supported capabilities",
+    "invariants": "Version immutable; ACL at technology and card/rule level; prohibit invalid compatible matrix."
+  },
+  {
+    "entity": "geometry_revision / topology_map",
+    "fields": "geometry_digest; graph_revision; feature_dag_digest; topology_id; exact_ref; predecessor; confidence; unit/frame",
+    "invariants": "Exact geometry separate display digest; feature relation and topology identity after rebuild; uncertain mapping needs review."
+  },
+  {
+    "entity": "mesh / mesh_region",
+    "fields": "mesh_id; geometry_digest; mesher_version; region/boundary tags; units/frame; quality; data_digest",
+    "invariants": "Mesh references immutable geometry digest; all material and BC tags resolved."
+  },
+  {
+    "entity": "model_family / model_configuration",
+    "fields": "family_id; allocation_id; profile_id; slot; domain_id; solver_route; specification_revision; params_digest; status",
+    "invariants": "All 80k IDs preserved; 200/family; uniqueness family/profile/slot; source/validation null until approved."
+  },
+  {
+    "entity": "model_version / qualification",
+    "fields": "version_id; allocation_id; code_digest; method_signature; capability; applicable_scope; approval; evidence_id",
+    "invariants": "Versioned configured model; unique signature or explicit alias; qualification bound to configuration, solver and scope."
+  },
+  {
+    "entity": "run_manifest / run_attempt",
+    "fields": "run_id; project/revision; allocation/version; solver/adapter/PDK/mesh digests; inputs; seed; state; attempt_no; lease_generation",
+    "invariants": "Immutable run input digest; unique project+idempotency key; attempt states/events; lease fencing."
+  },
+  {
+    "entity": "artifact / result / violation",
+    "fields": "artifact_digest; tenant; locator; type; size; units; run_id; field/metric descriptor; status; violation_id; rule; severity",
+    "invariants": "Immutable objects; refcount from authorized rows; raw violation never overwritten by waiver."
+  },
+  {
+    "entity": "requirement / test_contract / test_execution",
+    "fields": "brd_id; source_digest; design_component; acceptance; test_id; fixture_id; reference; tolerance; not_run/failed/passed/inconclusive",
+    "invariants": "Preserve original acceptance text; only executed tests create evidence; support many-to-many joins."
+  },
+  {
+    "entity": "approval / waiver / release",
+    "fields": "approval_id; actor; scope; revision; gate; expires; decision; waiver_id; issue_id; release_id; signed_digest",
+    "invariants": "No stale approval; waiver scoped to issue and revision; sign-off release immutable and complete scope."
+  },
+  {
+    "entity": "dataset / ML model / agent session",
+    "fields": "dataset_id/version; feature schema; split digest; training config; model artifact; card; session_id; plan/tool events",
+    "invariants": "No training beyond ACL; model/prompt/version trace; typed tools; audit retained without secrets."
+  },
+  {
+    "entity": "job_event / audit / outbox",
+    "fields": "event_id; run/ref; attempt; sequence; actor; timestamp; trace_id; event_type; payload_digest",
+    "invariants": "Monotonic per-run event sequence, immutable audit, transactionally published outbox; consumers dedup event ID."
+  }
+]

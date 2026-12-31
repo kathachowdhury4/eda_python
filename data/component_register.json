@@ -1,0 +1,194 @@
+[
+  {
+    "id": "CMP01",
+    "name": "Design workbench",
+    "package_path": "ui/workbench",
+    "design": "React + TypeScript workspaces; desktop embedded browser or private hosted web; keyboard, tree, canvas and 3D interaction.",
+    "interfaces": "POST edit commands, GET revision/objects/issues, subscribe job events; no direct DB or solver memory.",
+    "invariants": "Render/schematic/HDL/layout/3D selection uses stable IDs and view-only tessellation; concurrent edits rejected or rebased."
+  },
+  {
+    "id": "CMP02",
+    "name": "Project and revision service",
+    "package_path": "core/revision",
+    "design": "Aggregate project metadata, branch head, commit transaction, design change sets, approval lineage and diff.",
+    "interfaces": "createProject, forkRevision, applyCommand, compareRevision, freezeRevision",
+    "invariants": "Optimistic base_revision compare-and-swap; immutable released revision; transactional outbox."
+  },
+  {
+    "id": "CMP03",
+    "name": "Access and entitlement",
+    "package_path": "core/access",
+    "design": "Federate enterprise identities; tenant/project/role plus object-level policy and PDK entitlements.",
+    "interfaces": "authorize(actor, action, scope, object_version), revoke, listPermitted",
+    "invariants": "Deny by default and scope every operation; separate author/reviewer/releaser; do not trust UI-provided role."
+  },
+  {
+    "id": "CMP04",
+    "name": "Model registry and dispatch metadata",
+    "package_path": "core/model_registry",
+    "design": "Read family/config allocations, governed source cards, applicability expressions, concrete parameters and state gates.",
+    "interfaces": "listFamilies, resolveConfig, specifyConfig, promoteConfig, compareOriginalCandidate",
+    "invariants": "Stable BRD IDs; lack of evidence cannot promote; original immutable; versioned schema and signature checks."
+  },
+  {
+    "id": "CMP05",
+    "name": "Technology / PDK and library manager",
+    "package_path": "core/technology",
+    "design": "Store authorized references, layer/material/model/cell/rule definitions and supported subsets; ACL and version pinning.",
+    "interfaces": "importTechnology, validateCompatibility, resolveLibrary, checkEntitlement",
+    "invariants": "Reject missing layer, units, expired licenses, unsupported card/format; PDK not distributed without rights."
+  },
+  {
+    "id": "CMP06",
+    "name": "Artifact and manifest storage",
+    "package_path": "core/artifacts",
+    "design": "Immutable content-addressed objects; metadata database stores digest, URI, owner, ACL, media, schema and reference count.",
+    "interfaces": "stageArtifact, commitArtifact, resolveDigest, lease, gc",
+    "invariants": "Upload staging+digest verification; commit DB atomically; encrypted namespaces, no cross-tenant existence oracle."
+  },
+  {
+    "id": "CMP07",
+    "name": "Canonical design graph",
+    "package_path": "core/design_graph",
+    "design": "Typed instances, pin/net edges, hierarchical cells, layer/net objects, timing constraints and change maps.",
+    "interfaces": "elaborateGraph, queryObject, validateGraph, exportView",
+    "invariants": "Stable semantic IDs map to versioned derived artifacts; exact DBU polygon coordinates; unit-aware interface."
+  },
+  {
+    "id": "CMP08",
+    "name": "Geometry and assembly kernel",
+    "package_path": "kernel/geometry",
+    "design": "Parametric feature DAG; robust integer polygons and exact B-rep solids; local frames and assembly constraints.",
+    "interfaces": "applyFeature, rebuild, boolean, measure, intersect, section, exportGeometry",
+    "invariants": "Exact geometry separate from display triangulation; rollback invalid edits; maintain persistent topology naming and mapping confidence."
+  },
+  {
+    "id": "CMP09",
+    "name": "Mesh and field discretization",
+    "package_path": "kernel/mesh",
+    "design": "Generate volume/surface meshes, boundary and material tags, quality diagnostics, adaptive refinement and transfer maps.",
+    "interfaces": "meshGeometry, validateMesh, refineMesh, mapRegions",
+    "invariants": "Positive cell measures/Jacobians, region and boundary coverage plus method-specific quality; reject invalid essential mesh."
+  },
+  {
+    "id": "CMP10",
+    "name": "Workflow and job controller",
+    "package_path": "core/jobs",
+    "design": "Compile versioned DAG of tasks, stage dependencies, queue/resource admission, checkpoint lineage, retries and cancellation.",
+    "interfaces": "createManifest, submit, cancel, resume, status, subscribe",
+    "invariants": "Every retry new attempt; idempotency key scoped to project; never success on missing dependency or unsupported input."
+  },
+  {
+    "id": "CMP11",
+    "name": "Solver dispatcher and registry",
+    "package_path": "kernel/dispatch",
+    "design": "Resolve family-specific route, problem builder, kernel backend, data layout, error/status taxonomy and numerical capabilities.",
+    "interfaces": "inspectCapability, validateProblem, prepare, solve, checkpoint, collect",
+    "invariants": "Reject undispatched/missing configuration, unsupported material/units/boundaries, invalid mesh or unqualified scope; plugin isolation."
+  },
+  {
+    "id": "CMP12",
+    "name": "Results and postprocessor",
+    "package_path": "kernel/results",
+    "design": "Store field, scalar, graph and waveform artifacts; derived metrics, uncertainty, source references, visualization indexes.",
+    "interfaces": "publishResult, queryMetric, sliceField, extractWaveform, compareRuns",
+    "invariants": "Label estimated/inconclusive/nonconverged; safe derived quantities and unit metadata; no hidden transformations."
+  },
+  {
+    "id": "CMP13",
+    "name": "Independent validation harness",
+    "package_path": "qa/validation",
+    "design": "Version benchmark fixtures, independent reference data, tolerance contracts, result comparators and evidence.",
+    "interfaces": "buildTestPlan, evaluateFixture, compareReference, certifyScope",
+    "invariants": "Separate candidate and reference implementation; track tolerance provenance, unsupported/failed/inconclusive distinctly."
+  },
+  {
+    "id": "CMP14",
+    "name": "Constrained optimizer and upgrader",
+    "package_path": "kernel/optimizer",
+    "design": "Generate candidate parameters/method changes with budget; Pareto filtering and hard validation gates.",
+    "interfaces": "propose, evaluate, compareBaseline, rejectOrRecommend, rollback",
+    "invariants": "Never modify approved original; feasible improvement required plus reviewer and independent reference; retain original if still valid."
+  },
+  {
+    "id": "CMP15",
+    "name": "ML training and inference",
+    "package_path": "ai/ml",
+    "design": "Version datasets/features/splits/model cards, train/validate and deploy approved surrogate inference with uncertainty/OOD controls.",
+    "interfaces": "trainModel, evaluateModel, registerModelVersion, predict",
+    "invariants": "No label leakage, holdout by design family, no predicted score satisfies deterministic sign-off."
+  },
+  {
+    "id": "CMP16",
+    "name": "GenAI and retrieval",
+    "package_path": "ai/assistant",
+    "design": "Authorize retrieval, build context, generate typed drafts with evidence links, redact restricted data and record review.",
+    "interfaces": "retrieve, draftArtifact, evaluateGrounding, citeContext",
+    "invariants": "No external transfer by default; prompt is untrusted, citations bound to source revision, generated artifact quarantined."
+  },
+  {
+    "id": "CMP17",
+    "name": "Agent supervisor",
+    "package_path": "ai/agents",
+    "design": "Plan bounded task DAG and coordinate specialist agents; typed tool registry, attempt budget and review loop.",
+    "interfaces": "createPlan, requestTool, executeApproved, reconcile, stop",
+    "invariants": "Every tool call authorized by CMP18/CMP03, deterministic tests by CMP13, no direct shell/network or release write."
+  },
+  {
+    "id": "CMP18",
+    "name": "Policy and approval gates",
+    "package_path": "core/policy",
+    "design": "State machine promotion rules, policy versioning, human approvals, waiver ledger and deny reasons.",
+    "interfaces": "evaluateGate, requestApproval, approve, deny, createWaiver",
+    "invariants": "Approval bound to actor/action/project/revision/expiry; waiver retains underlying failure; fail closed on missing evidence."
+  },
+  {
+    "id": "CMP19",
+    "name": "Release and manufacturing handoff",
+    "package_path": "core/release",
+    "design": "Assemble immutable qualified scope bundle; gate evidence, signed manifest, exports, supported-deck/PDK scope.",
+    "interfaces": "validateRelease, prepareBundle, approveRelease, exportRelease",
+    "invariants": "No foundry or programming claim outside licensed independently tested scope; no unresolved mandatory hard gate."
+  },
+  {
+    "id": "CMP20",
+    "name": "Format and external-tool adapters",
+    "package_path": "adapters",
+    "design": "Versioned parsers/writers/external executable adapters; whitelist feature subset, units and exit/status mappings.",
+    "interfaces": "importFormat, exportFormat, invokeTool, translateDiagnostics",
+    "invariants": "No silent loss; temporary sandbox and resource limits; exact tool version, input/output digest, license approval."
+  },
+  {
+    "id": "CMP21",
+    "name": "Audit and observability",
+    "package_path": "core/telemetry",
+    "design": "Run/trace IDs, resource metrics, stage logs, immutable audit event trail, scrub sensitive payload.",
+    "interfaces": "emitEvent, appendAudit, getRunTrace, recordMetric",
+    "invariants": "Separate tamper-evident audit from mutable logs; avoid secret/project payload leaks."
+  },
+  {
+    "id": "CMP22",
+    "name": "Worker runtime and compute scheduler",
+    "package_path": "runtime/workers",
+    "design": "Isolated local or remote container/process worker pools, CPU/GPU/memory quotas, leases, cancellation and checkpoint.",
+    "interfaces": "admit, leaseTask, heartbeat, checkpoint, drain",
+    "invariants": "Untrusted plugins run out-of-process; retry safe only from compatible checkpoint; lease fencing and atomic publication."
+  },
+  {
+    "id": "CMP23",
+    "name": "Document and evidence exporter",
+    "package_path": "core/export",
+    "design": "Generate human-readable reports, tables, graphs, geometry/data and traceability package from authorized immutable revisions.",
+    "interfaces": "buildReport, exportEvidence, redactBundle",
+    "invariants": "Maintain provenance/units and explicit failure labels; only authorized data; report digest linked to exact run."
+  },
+  {
+    "id": "CMP24",
+    "name": "Multiphysics coupling coordinator",
+    "package_path": "kernel/coupling",
+    "design": "Build coupling graph, interface units/frame/material mapping, one-way/two-way synchronization, fixed-point or monolithic policy.",
+    "interfaces": "buildCoupling, transferField, iterate, evaluateResidual",
+    "invariants": "Conservative transfer for integral quantities, point fields separate; missing mapping or divergent coupling blocks final result."
+  }
+]

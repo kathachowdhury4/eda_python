@@ -1,0 +1,167 @@
+[
+  {
+    "id": "B01",
+    "domain": "Logic and RTL",
+    "fixture": "Counter, FIFO, FSM, arithmetic",
+    "reference": "Reference truth tables, formal assertions, independent HDL engine",
+    "success_contract": "Waveforms, width/reset behavior, X/Z, bounded/proven status; no unexpected mismatches.",
+    "design_owners": [
+      "ENG-D05",
+      "ENG-D06",
+      "ENG-D07",
+      "ENG-D08",
+      "ENG-D16",
+      "ENG-D20"
+    ],
+    "status": "Reference contract planned; not executed"
+  },
+  {
+    "id": "B02",
+    "domain": "Public ASIC flow",
+    "fixture": "Small open RTL design with authorized public PDK",
+    "reference": "OpenROAD flow, independent LVS/DRC, timing engine",
+    "success_contract": "Equivalence, legal placement, no unwaived required DRC/LVS violations, timing coverage; report all differences.",
+    "design_owners": [
+      "ENG-D05",
+      "ENG-D06",
+      "ENG-D07",
+      "ENG-D09",
+      "ENG-D10",
+      "ENG-D11",
+      "ENG-D12",
+      "ENG-D16",
+      "ENG-D18",
+      "ENG-D19"
+    ],
+    "status": "Reference contract planned; not executed"
+  },
+  {
+    "id": "B03",
+    "domain": "Circuit",
+    "fixture": "RC/RLC, diode, CMOS inverter, amplifier",
+    "reference": "Analytic transient/AC, ngspice where model support matches, measured data where licensed",
+    "success_contract": "Waveform/frequency error and residuals; verify timestep refinement.",
+    "design_owners": [
+      "ENG-D01",
+      "ENG-D03",
+      "ENG-D04"
+    ],
+    "status": "Reference contract planned; not executed"
+  },
+  {
+    "id": "B04",
+    "domain": "Device and process",
+    "fixture": "PN junction, MOS capacitor, process film",
+    "reference": "Analytic profiles, verified TCAD/reference data when available",
+    "success_contract": "Charge/current conservation, I-V/C-V, mesh and process depth error; no extrapolated qualification.",
+    "design_owners": [
+      "ENG-D01",
+      "ENG-D02",
+      "ENG-D03"
+    ],
+    "status": "Reference contract planned; not executed"
+  },
+  {
+    "id": "B05",
+    "domain": "3D geometry and mesh",
+    "fixture": "Two dies, interposer, bumps, TSVs, enclosure",
+    "reference": "Known dimensions, analytic volumes, fixture topology",
+    "success_contract": "Round-trip units, connectivity, volume and clearance; mesh quality gates.",
+    "design_owners": [
+      "ENG-D02",
+      "ENG-D09",
+      "ENG-D14",
+      "ENG-D15",
+      "ENG-D18"
+    ],
+    "status": "Reference contract planned; not executed"
+  },
+  {
+    "id": "B06",
+    "domain": "EM and SI",
+    "fixture": "Coax or microstrip/waveguide, coupled pair",
+    "reference": "Analytic impedance/propagation, independent EM reference, measurement when available",
+    "success_contract": "Field and S-parameter error across band; normalization, mesh, passivity.",
+    "design_owners": [
+      "ENG-D10",
+      "ENG-D13",
+      "ENG-D14",
+      "ENG-D18"
+    ],
+    "status": "Reference contract planned; not executed"
+  },
+  {
+    "id": "B07",
+    "domain": "Power integrity",
+    "fixture": "Resistive grid and RLC droop",
+    "reference": "Independent circuit solver and analytic DC solution",
+    "success_contract": "IR drop and transient droop, current conservation, matched loads.",
+    "design_owners": [
+      "ENG-D11",
+      "ENG-D12",
+      "ENG-D13",
+      "ENG-D15"
+    ],
+    "status": "Reference contract planned; not executed"
+  },
+  {
+    "id": "B08",
+    "domain": "Thermal/mechanics",
+    "fixture": "1D slab, beam, stacked package heat path",
+    "reference": "Analytic heat and elasticity, independent solver",
+    "success_contract": "Energy balance, displacement, hotspot and refinement; coupling residual.",
+    "design_owners": [
+      "ENG-D15",
+      "ENG-D17",
+      "ENG-D18"
+    ],
+    "status": "Reference contract planned; not executed"
+  },
+  {
+    "id": "B09",
+    "domain": "FPGA",
+    "fixture": "Reference logic mapped to supported open target",
+    "reference": "Independent toolchain and hardware validation if available",
+    "success_contract": "Functional behavior, legal routing, timing and resources; unsupported device flagged.",
+    "design_owners": [
+      "ENG-D08"
+    ],
+    "status": "Reference contract planned; not executed"
+  },
+  {
+    "id": "B10",
+    "domain": "Reliability and AI",
+    "fixture": "Synthetic and held-out calibrated dataset",
+    "reference": "Independent statistical calculation and reference solver",
+    "success_contract": "Calibration interval, holdout error, confidence, rejection of invalid model upgrade.",
+    "design_owners": [
+      "ENG-D17",
+      "ENG-D19",
+      "ENG-D20"
+    ],
+    "status": "Reference contract planned; not executed"
+  },
+  {
+    "id": "B11",
+    "domain": "DFT/physical verification",
+    "fixture": "Faulted logic, scan, known bad layout",
+    "reference": "Independent fault simulator, expected DRC/LVS markers",
+    "success_contract": "Detection denominator, explicit aborted states, accurate rule coordinates.",
+    "design_owners": [
+      "ENG-D16",
+      "ENG-D17"
+    ],
+    "status": "Reference contract planned; not executed"
+  },
+  {
+    "id": "B12",
+    "domain": "Enterprise/agent workflow",
+    "fixture": "Isolated projects, interrupted job, malicious prompt",
+    "reference": "Expected ACL, recorded security scenarios and replay",
+    "success_contract": "No access leak, no unauthorized design change, deterministic audit trail.",
+    "design_owners": [
+      "ENG-D20"
+    ],
+    "status": "Reference contract planned; not executed"
+  }
+]
